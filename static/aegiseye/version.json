@@ -1,13 +1,13 @@
 {
-  "version": "1.2.4",
+  "version": "1.2.5",
   "version_tuple": [
     1,
     2,
-    4
+    5
   ],
-  "download_url": "https://cdn.forgeandflight.com/releases/AegisEye-1.2.4.zip",
-  "release_notes": "AegisEye v1.2.4",
+  "download_url": "https://cdn.forgeandflight.com/releases/AegisEye-1.2.5.zip",
+  "release_notes": "AegisEye v1.2.5",
   "released_at": "2026-12-16",
   "min_windows": "10.0.19041",
-  "sha256": "70eaad03245231cf430a73e7698b630c06ef1ba49b6b598956f55b282658d792"
+  "sha256": "ab77a0e949ee9d10f452feb5a79985e512a76e3ecba8c96a3892b256df0a0c80"
 }
